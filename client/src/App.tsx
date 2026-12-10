@@ -9,6 +9,7 @@ import Experience from "./pages/Experience";
 import Education from "./pages/Education";
 import SpotifyMatch from "./pages/SpotifyMatch"
 import Callback from "./pages/Callback";
+import Chat from "./pages/Chat";
 
 export default function App() {
   return (
@@ -23,6 +24,7 @@ export default function App() {
             <Route path="/education" element={<Education />} />
             <Route path="/spotify-match" element={<SpotifyMatch />} />
             <Route path="/callback" element={<Callback />} />
+            <Route path="/chat" element={<Chat />} />
           </Routes>
         </main>
         <Footer />

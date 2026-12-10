@@ -43,6 +43,9 @@ export default function Navbar() {
           <NavLink to="/spotify-match" className={({ isActive }) => (isActive ? active : link)}>
             Spotify
           </NavLink>
+          <NavLink to="/chat" className={({ isActive }) => (isActive ? active : link)}>
+            Chat
+          </NavLink>
         </nav>
 
         <div
