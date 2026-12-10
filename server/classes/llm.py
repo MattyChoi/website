@@ -1,5 +1,13 @@
-from pydantic import BaseModel
+from typing import Literal
+
+from pydantic import BaseModel, Field
+
+
+class ChatMessage(BaseModel):
+    role: Literal["user", "assistant"]
+    content: str = Field(min_length=1, max_length=4000)
 
 
 class ChatRequest(BaseModel):
-    message: str
+    # The whole conversation so far, oldest first. The backend adds the system prompt.
+    messages: list[ChatMessage] = Field(min_length=1, max_length=20)

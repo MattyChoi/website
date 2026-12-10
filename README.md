@@ -7,7 +7,7 @@ Creating a personal website for myself here. Link: [mattychoi.com](mattychoi.com
 ```
 personal-website/
 │
-├── frontend/                        # React app
+├── client/                        # React app
 │   ├── public/
 │   ├── src/
 │   │   ├── components/
@@ -30,7 +30,7 @@ personal-website/
 │   ├── package.json
 │   └── vite.config.js (or CRA config)
 │
-├── backend/
+├── server/
 │   ├── app/
 │   │   ├── main.py                # FastAPI entry
 │   │   │
@@ -42,22 +42,8 @@ personal-website/
 │   │   │   ├── routes/
 │   │   │   │   └── chat.py
 │   │   │   └── deps.py
-│   │   │
-│   │   ├── services/
-│   │   │   ├── llm_service.py
-│   │   │   └── rag_service.py
-│   │   │
-│   │   ├── models/
-│   │   │   └── chat_models.py
-│   │   │
-│   │   ├── db/
-│   │   │   └── vectorstore.py
-│   │   │
-│   │   └── utils/
-│   │       └── document_loader.py
-│   │
-│   ├── chroma_db/                # Persistent vector DB
-│   ├── requirements.txt
+│   ├── pyproject.toml            # uv project (deps + Python version)
+│   ├── uv.lock
 │   ├── .env
 │   └── gunicorn_conf.py
 │

@@ -6,11 +6,8 @@ import os
 import base64
 
 from dotenv import load_dotenv
-import os
-from openai import OpenAI
 
-from classes.llm import ChatRequest
-from api import spotify
+from api import chat, spotify
 
 
 # Load up environment environment variables
@@ -37,7 +34,8 @@ app.add_middleware(
 # Add spotify routes
 app.include_router(spotify.router)
 
-# client = OpenAI(api_key=os.getenv("OPENAI_API_KEY"))
+# Add chat routes (Qwen on Home PC over Tailscale)
+app.include_router(chat.router)
 
 
 @app.get("/hello")
